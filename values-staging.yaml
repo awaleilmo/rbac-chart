@@ -1,0 +1,8 @@
+namespaces:
+  - b2c-staging
+  - b2b-staging
+
+permissions:
+  - role: basic-role
+    users:
+      - elkoadp@gmail.com

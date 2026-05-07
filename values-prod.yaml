@@ -1,0 +1,12 @@
+namespaces:
+  - b2c-prod
+  - b2b-prod
+
+permissions:
+  - role: basic-role
+    users:
+      - elkoadp@gmail.com
+
+  - role: env-reader
+    users:
+      - security@gmail.com
